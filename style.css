@@ -1,0 +1,478 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   EDUCORE - GLOBAL THEME
+============================== */
+
+:root {
+    --primary: #263f67;
+    --primary-dark: #172b4d;
+    --primary-light: #496c9c;
+    --background: #f4f6fa;
+    --surface: #ffffff;
+    --text: #263247;
+    --muted: #7c8799;
+    --border: #e8edf4;
+    --success: #229b65;
+    --danger: #d9534f;
+    --shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: var(--primary-dark);
+    padding: 25px 16px;
+    color: white;
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.brand {
+    padding: 0 12px 28px;
+}
+
+.brand h2,
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo-sub {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #aab8d0;
+    margin-top: 5px;
+}
+
+.nav-heading {
+    color: #8fa2c0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 15px 12px 8px;
+}
+
+.sidebar a {
+    display: block;
+    color: #dce5f3;
+    padding: 12px;
+    margin: 4px 0;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #304b73;
+    color: white;
+}
+
+.sidebar a.logout {
+    color: #ffb4b4;
+}
+
+.sidebar-footer {
+    border-top: 1px solid #405574;
+    margin-top: 25px;
+    padding: 18px 12px;
+    color: #dce5f3;
+    font-size: 12px;
+}
+
+.sidebar-footer p {
+    color: #9eafc8;
+    font-size: 10px;
+}
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.main {
+    margin-left: 255px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.topbar p {
+    color: var(--muted);
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+.admin {
+    background: white;
+    padding: 11px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: var(--shadow);
+    white-space: nowrap;
+}
+
+.admin-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #27ae60;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* ==============================
+   WELCOME BANNER
+============================== */
+
+.welcome-banner {
+    background: linear-gradient(120deg, #263f67, #496c9c);
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.banner-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #c7d7ef;
+}
+
+.welcome-banner h2 {
+    margin: 12px 0 8px;
+    font-size: 25px;
+}
+
+.welcome-banner p {
+    margin: 0;
+    color: #dce6f5;
+    font-size: 13px;
+}
+
+.banner-icon {
+    font-size: 55px;
+    opacity: 0.6;
+}
+
+/* ==============================
+   DASHBOARD CARDS
+============================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    min-width: 0;
+}
+
+.card-icon {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: var(--primary-light);
+}
+
+.card p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.card h2 {
+    font-size: 27px;
+    margin: 9px 0;
+    color: var(--primary);
+    overflow-wrap: anywhere;
+}
+
+.card small {
+    color: #9ba4b2;
+    font-size: 10px;
+}
+
+/* ==============================
+   DASHBOARD GRID
+============================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* ==============================
+   CONTENT SECTIONS
+============================== */
+
+.section {
+    background: white;
+    padding: 24px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    min-width: 0;
+}
+
+.section h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+}
+
+.section-subtitle {
+    font-size: 11px;
+    color: #929baa;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   FORMS
+============================== */
+
+.section form {
+    width: 100%;
+}
+
+.section input,
+.section select,
+.section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+    background: white;
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+}
+
+.section input:focus,
+.section select:focus,
+.section textarea:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(73, 108, 156, 0.1);
+}
+
+.section button {
+    cursor: pointer;
+}
+
+/* ==============================
+   TABLES
+============================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 13px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+th {
+    background: #f5f7fb;
+    color: #344563;
+    font-weight: 600;
+}
+
+td {
+    color: #536176;
+}
+
+tbody tr:hover {
+    background: #f9fbfe;
+}
+
+/* ==============================
+   FEES
+============================== */
+
+.fee-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.fee-row:last-child {
+    border-bottom: none;
+}
+
+/* ==============================
+   ANNOUNCEMENTS
+============================== */
+
+.announcement {
+    padding: 15px;
+    margin: 12px 0;
+    background: #f7f9fc;
+    border-left: 3px solid var(--primary-light);
+    border-radius: 7px;
+}
+
+.announcement strong {
+    font-size: 13px;
+}
+
+.announcement p {
+    color: #68758a;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.announcement small {
+    color: #9ba4b2;
+    font-size: 10px;
+}
+
+/* ==============================
+   STATUS MESSAGES
+============================== */
+
+.success-text {
+    color: var(--success);
+}
+
+.danger-text {
+    color: var(--danger);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1100px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 18px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin: 3px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-banner {
+        padding: 22px;
+    }
+
+    .welcome-banner h2 {
+        font-size: 20px;
+    }
+
+    .banner-icon {
+        font-size: 35px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+}
